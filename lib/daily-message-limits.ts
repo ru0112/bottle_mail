@@ -1,7 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "@/types/database";
 
-export const DAILY_MESSAGE_LIMIT = 1;
+export const DAILY_MESSAGE_LIMIT = 3;
 
 export type DailyMessageUsage = {
   message_count: number;
